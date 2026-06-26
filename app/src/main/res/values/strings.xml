@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">My Book Catalog</string>
+    <string name="header_title">My Book Catalog</string>
+    <string name="featured_book_label">FEATURED BOOK</string>
+    <string name="featured_sci_fi_label">FEATURED SCI-FI</string>
+    <string name="featured_literary_label">FEATURED LITERARY</string>
+    <string name="featured_psychology_label">FEATURED PSYCHOLOGY</string>
+    <string name="featured_fantasy_label">FEATURED FANTASY</string>
+
+    <string name="content_desc_book_cover">Book Cover</string>
+    <string name="content_desc_featured">Featured Book</string>
+
+    <string name="purchase_button_text">Purchase with Mobile Money</string>
+    <string name="payment_initiating">Initiating Mobile Money payment for: %1$s</string>
+    <string name="payment_successful">Payment Successful! You now have access to %1$s</string>
+
+    <!-- Book Titles -->
+    <string name="title_last_ember">The Last Ember</string>
+    <string name="title_quantum_mirage">Quantum Mirage</string>
+    <string name="title_roots_wings">Roots &amp; Wings</string>
+    <string name="title_mind_sculptor">The Mind Sculptor</string>
+    <string name="title_chronicles_library">Inkbound: Chronicles of the Lost Library</string>
+    <string name="title_startup_savage">Startup Savage</string>
+    <string name="title_neon_ghosts">Neon Ghosts</string>
+    <string name="title_eat_green">Eat Green, Live Clean</string>
+    <string name="title_crimson_skies">Beneath Crimson Skies</string>
+    <string name="title_art_stillness">The Art of Stillness</string>
+
+    <!-- Book Authors -->
+    <string name="author_daniel_roth">Daniel Roth</string>
+    <string name="author_lila_chen">Lila Chen</string>
+    <string name="author_maria_esteban">Maria Esteban</string>
+    <string name="author_evan_shaw">Dr. Evan Shaw</string>
+    <string name="author_faulkner">J.R. Faulkner</string>
+    <string name="author_nicole_vega">Nicole Vega</string>
+    <string name="author_khalid_jones">Khalid Jones</string>
+    <string name="author_sanjay_patel">Dr. Sanjay Patel</string>
+    <string name="author_tomasz_novak">Tomasz Novak</string>
+    <string name="author_tara_bell">Tara Bell</string>
+</resources>
